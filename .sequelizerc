@@ -1,0 +1,8 @@
+const path = require('path');
+
+module.exports = {
+  'config': path.resolve('src/db/config.js'),       // archivo de configuración de la DB
+  'models-path': path.resolve('src/models'),       // carpeta de modelos
+  'seeders-path': path.resolve('src/seeders'),     // carpeta de seeders
+  'migrations-path': path.resolve('src/migrations') // carpeta de migraciones
+};
